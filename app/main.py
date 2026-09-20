@@ -5,7 +5,7 @@ from app.models import TextRequest
 
 
 app = FastAPI(
-    title="Text Stats API",
+    title="Wobble",
     version="0.1.0",
     descripti="An API for analyzing text and calculating useful writing statistics."
 )
@@ -19,4 +19,3 @@ def root():
 def analyze(request: TextRequest):
     return analyze_text(request.text)
 
-    

@@ -2,13 +2,23 @@
 
 > Small, focused APIs for developers.
 
-Wobble is a collection of lightweight developer tools designed to make common tasks simpler.
+[![Live API](https://img.shields.io/badge/Live%20API-Online-brightgreen)](https://wobble-f6ny.onrender.com/)
+[![Docs](https://img.shields.io/badge/API-Docs-blue)](https://wobble-f6ny.onrender.com/docs)
 
-Each Wobble project focuses on doing one thing well, with a simple API, clear documentation, and an emphasis on being easy to use and understand.
+Wobble is part of the **Pocket Series**, a collection of open-sourced lightweight developer tools. Each project is designed to make a common task a little simpler.
+
+Every Pocket project focuses on doing one thing well, with a simple API, clear documentation, and an emphasis on being easy to use, understand, and build with.
+
+
+## Live API
+
+🌐 **API:** https://wobble-f6ny.onrender.com/
+
+📖 **Interactive Docs:** https://wobble-f6ny.onrender.com/docs
+
+> The free hosted instance may take a little longer to respond after a period of inactivity.
 
 ## 🐛 Wobble — Text Analysis API
-
-The first tool in the Wobble family.
 
 Wobble analyzes text and returns useful writing statistics through a simple REST API.
 
@@ -141,7 +151,9 @@ Wobble is built around a simple idea:
 
 **Useful tools don't need to be complicated.**
 
-Each project aims to stay focused, lightweight, and approachable while still being practical enough to use in real applications.
+As part of the Pocket Series, Wobble aims to stay focused, lightweight, and approachable while being practical enough for real-world use.
+
+Every feature should have a purpose, and every part of the API should be easy to understand and use.
 
 ## License
 

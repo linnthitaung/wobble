@@ -71,7 +71,7 @@ Content-Type: application/json
 Clone the repository and create a virtual environment:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/wobble.git
+git clone https://github.com/linnthitaung/wobble.git
 cd wobble
 
 python -m venv .venv
